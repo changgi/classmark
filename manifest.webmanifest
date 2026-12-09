@@ -1,0 +1,14 @@
+{
+  "name": "Classmark",
+  "short_name": "Classmark",
+  "description": "비밀문서 등급 관리 대장의 등급 근거·표시·취급 인가·보관·복제·예고문·재분류·파기를 여덟 신호로 판정하고 손볼 문서를 짚습니다.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f1ec",
+  "theme_color": "#1f3553",
+  "lang": "ko",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
