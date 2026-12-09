@@ -149,6 +149,8 @@ describe("표본 판정", () => {
     expect(rowVerdict(r.rows[1])).toBe("nobasis");
     expect(rowVerdict(r.rows[2])).toBe("ok");
     expect(rowVerdict(r.rows[5])).toBe("nograde");
+    expect(rowVerdict(r.rows[3], { today: TODAY })).toBe("overdue");
+    expect(rowVerdict(r.rows[4], { today: TODAY })).toBe("weakstorage");
   });
   it("오늘 날짜가 바뀌어도 기한 판정이 흔들리지 않는다", () => {
     const r = analyze(SAMPLE_BAD_KO, { today: "2026-12-31T12:00:00Z" });

@@ -463,7 +463,7 @@ export function analyze(text, opts = {}) {
   };
 }
 
-export function rowVerdict(row) {
+export function rowVerdict(row, opts = {}) {
   const grade = gradeRank(row.gradeRaw);
   if (grade === null) return "nograde";
   if (grade === 0) return "open";
@@ -481,8 +481,12 @@ export function rowVerdict(row) {
   if (grade === 3 && copy !== "authorized") return "unapprovedcopy";
   const notice = noticeKind(row.noticeRaw);
   if (notice.kind !== "ok") return "nonotice";
+  const today = opts.today ? new Date(opts.today) : new Date();
+  const todayUtc = new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate(), 12));
+  if (notice.date && dayDiff(notice.date, todayUtc) >= 0 && disposalKind(row.disposalRaw) !== "done") return "overdue";
   const review = parseDate(row.reviewRaw);
   if (!review) return "noreview";
+  if (dayDiff(review, todayUtc) > REVIEW_DAYS) return "oldreview";
   return "ok";
 }
 

@@ -170,7 +170,7 @@
 "판정 신호": "decision signals",
 "판정하기": "Check",
 "판정할 대장이 없습니다.": "No register to check.",
-"표본 · 한결기록원 2026년 비밀문서 대장": "Sample · Hangyeol Archives, 2026 classified register",
+"표본 · 한결기록원 2026년 대장": "Sample · Hangyeol Archives, 2026 classified register",
 "표본 — 등급을 지킨 대장": "Sample — a register that keeps its grades",
 "표본 — 손볼 문서가 많은 대장": "Sample — a register with much to fix",
 "표본 문서": "sample documents",
