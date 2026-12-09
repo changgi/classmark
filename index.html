@@ -32,6 +32,8 @@
   :focus-visible { outline: 2px solid #8a2b2b; outline-offset: 2px; }
   a, button, input, select, textarea, summary, [role="button"] { touch-action: manipulation; }
   html { overflow-x: clip; }
+  .mini th:nth-child(1), .mini td:nth-child(1) { width: 50%; }
+  .mini th:nth-child(3), .mini td:nth-child(3) { width: 27%; white-space: nowrap; font-size: 13px; }
   #projects .legend li[data-k="watch"] i { background: #7a5a12; }
   #projects .legend li[data-k="tight"] i { background: #8a2b2b; }
 </style>
@@ -112,11 +114,11 @@
           <li data-on="0"><i></i>재분류 검토</li>
         </ul>
         <table class="mini">
-          <thead><tr><th>문서</th><th>등급</th><th>보관</th><th>판정</th></tr></thead>
+          <thead><tr><th>문서</th><th>등급</th><th>판정</th></tr></thead>
           <tbody>
-            <tr><td>보안감사 결과보고</td><td>Ⅰ급</td><td>철제캐비닛</td><td>보관</td></tr>
-            <tr><td>기록교류 협정 계획</td><td>Ⅱ급</td><td>개방서가</td><td>인가</td></tr>
-            <tr><td>비밀기록물 이관 계획</td><td>미기재</td><td>책상 서랍</td><td>등급</td></tr>
+            <tr><td>보안감사 결과보고</td><td>Ⅰ급</td><td>보관 약함</td></tr>
+            <tr><td>기록교류 협정 계획</td><td>Ⅱ급</td><td>인가 낮음</td></tr>
+            <tr><td>비밀기록물 이관 계획</td><td>미기재</td><td>등급 없음</td></tr>
           </tbody>
         </table>
       </div>

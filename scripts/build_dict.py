@@ -65,6 +65,9 @@ DICT = {
     "개방서가": "Open shelving",
     "책상 서랍": "Desk drawer",
     "미기재": "not stated",
+    "보관 약함": "weak storage",
+    "인가 낮음": "low clearance",
+    "등급 없음": "no grade",
     "등급 있음": "graded",
     "잠금 보관": "locked storage",
     # ── 01 대장 ──
